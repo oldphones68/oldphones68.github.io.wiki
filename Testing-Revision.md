@@ -31,3 +31,9 @@ Probably we should revert the latest with the any previous commit(s).
 Let's check!
 
 Ow great!
+
+Alhamdulillah!
+
+I have learned how going back and forth works.
+
+To go back we always have to select the **_latest (one) commit_** and **_that previous one commit_** where we want to go back!
