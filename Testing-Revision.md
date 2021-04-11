@@ -15,3 +15,5 @@ So... Then?
 Probably, Going to a previous desired commit > Making the edits > Saving can be solution!  
 
 Let's try!
+
+Going to version 2 and making the edit!
