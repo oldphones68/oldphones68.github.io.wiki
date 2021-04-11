@@ -2,10 +2,30 @@ Hi this is the first page!
 And we are writing!  
 This is going to be the 3rd commit!  
 
-And this should be 'mitsaekn'. And also be reversed!
+Ow! Reversed Succesfully!  
 
-Oww! Successfully reverted to 3 from 17!
+It is time to do some messy things!  
 
-Assumption of 17 was correct!
+Let's compare revision 6 and 3, and try to reverse and see what happens!  
 
-Let's save this (19) and then revert to 17 again!
+**No! It is NOT going to be just selecting commit 3 and 6 and pressing the button `Revert Change`.**  
+
+So... Then?
+
+Probably, Going to a previous desired commit > Making the edits > Saving can be solution!  
+
+Let's try!
+
+Going to version 2 and making the edit!
+
+It is NOT working! Starting the version 2 in edit mode shows the latest version!!!
+
+But, Choosing the `Revert Change` is working for commit 13-15!
+
+Check https://github.com/oldphones68/oldphones68.github.io/wiki/Testing-Revision/_history
+
+Trying again to revert 12 and 9. It is NOT working!
+
+Probably we should revert the latest with the any previous commit(s).
+
+Let's check!
