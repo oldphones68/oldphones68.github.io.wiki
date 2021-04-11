@@ -4,4 +4,6 @@ This is going to be the 3rd commit!
 
 Ow! Reversed Succesfully!  
 
-It is time to do some messy things!
+It is time to do some messy things!  
+
+Let's compare revision 6 and 3, and try to reverse and see what happens!
