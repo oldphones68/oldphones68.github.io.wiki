@@ -19,3 +19,7 @@ Let's try!
 Going to version 2 and making the edit!
 
 It is NOT working! Starting the version 2 in edit mode shows the latest version!!!
+
+But, Choosing the `Revert Change` is working for commit 13-15!
+
+Check https://github.com/oldphones68/oldphones68.github.io/wiki/Testing-Revision/_history
