@@ -11,3 +11,7 @@ Let's compare revision 6 and 3, and try to reverse and see what happens!
 **No! It is NOT going to be just selecting commit 3 and 6 and pressing the button `Revert Change`.**  
 
 So... Then?
+
+Probably, Going to a previous desired commit > Making the edits > Saving can be solution!  
+
+Let's try!
