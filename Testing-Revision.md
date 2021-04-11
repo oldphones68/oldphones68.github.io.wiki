@@ -6,4 +6,6 @@ Ow! Reversed Succesfully!
 
 It is time to do some messy things!  
 
-Let's compare revision 6 and 3, and try to reverse and see what happens!
+Let's compare revision 6 and 3, and try to reverse and see what happens!  
+
+**No! It is NOT going to be just selecting commit 3 and 6 and pressing the button Revert Change.**
